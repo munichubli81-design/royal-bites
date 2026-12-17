@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Royal Bites — a premium restaurant experience in Karachi. Explore our menu and build your order.">
+  <meta name="theme-color" content="#11100e">
+  <title>Royal Bites | Fine Dining in Karachi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Royal Bites home">ROYAL <span>BITES</span><i>.</i></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">Home</a><a href="#story">Our Story</a><a href="#menu">Menu</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cart" href="#order">Your order <span id="cartCount">0</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">A TASTE WORTH REMEMBERING</p>
+        <h1>Good food.<br><em>Golden moments.</em></h1>
+        <p class="hero-copy">Thoughtful ingredients, bold flavours and warm hospitality. Discover your next favourite meal at Royal Bites.</p>
+        <a class="button button-gold" href="#menu">Explore the menu <span>↗</span></a>
+      </div>
+      <div class="hero-note"><span>01 / 03</span><span>CRAFTED WITH PASSION</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="story">
+      <div>
+        <p class="eyebrow">WELCOME TO ROYAL BITES</p>
+        <h2>A little extraordinary<br>in every <em>bite.</em></h2>
+      </div>
+      <p class="intro-copy">We believe a great meal is more than what is on the plate. It is the ingredients, the care behind every recipe and the people gathered around the table.</p>
+    </section>
+
+    <section class="menu-section section-wrap" id="menu">
+      <div class="section-heading">
+        <div><p class="eyebrow">MADE TO BE SAVOURED</p><h2>Our <em>favourites</em></h2></div>
+        <p>Freshly selected classics<br>for every kind of craving.</p>
+      </div>
+      <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+    </section>
+
+    <section class="feature">
+      <div class="feature-image" role="img" aria-label="Restaurant dining table"></div>
+      <div class="feature-copy">
+        <p class="eyebrow">THE ROYAL EXPERIENCE</p>
+        <h2>Made with care.<br><em>Served with heart.</em></h2>
+        <p>From the first hello to the last bite, we want every visit to feel special. Bring your appetite — we’ll take care of the rest.</p>
+        <a class="text-link" href="#contact">Come say hello <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="order-section section-wrap" id="order">
+      <div class="section-heading">
+        <div><p class="eyebrow">YOUR TABLE, YOUR CHOICE</p><h2>Your <em>order</em></h2></div>
+        <p>Add your favourites<br>and review them here.</p>
+      </div>
+      <div class="order-layout">
+        <div class="cart-panel">
+          <div class="cart-head"><h3>Selected dishes</h3><button class="clear-button" id="clearCart">Clear all</button></div>
+          <div id="cartItems"><p class="empty-cart">Your order is empty. Choose something delicious from our menu.</p></div>
+        </div>
+        <aside class="summary-panel">
+          <h3>Order summary</h3>
+          <div class="summary-line"><span>Subtotal</span><strong id="subtotal">Rs. 0</strong></div>
+          <div class="summary-line"><span>Delivery</span><span>Not included</span></div>
+          <div class="summary-total"><span>Total</span><strong id="total">Rs. 0</strong></div>
+          <button class="button button-gold full-button" id="demoOrder">Review demo order</button>
+          <p class="fine-print">Demo only — no payment or real order is placed.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <p class="eyebrow">WE’D LOVE TO HEAR FROM YOU</p>
+      <h2>Make it a <em>Royal</em> day.</h2>
+      <p>Karachi, Pakistan · Add your real address and contact details before publishing for a business.</p>
+      <a class="button button-outline" href="mailto:hello@example.com">Send an enquiry</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#home">ROYAL <span>BITES</span><i>.</i></a>
+    <p>© <span id="year"></span> Royal Bites. A sample website project.</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
+  <dialog class="order-dialog" id="orderDialog">
+    <div class="dialog-inner">
+      <button class="dialog-close" id="closeDialog" aria-label="Close">×</button>
+      <p class="eyebrow">ORDER PREVIEW</p>
+      <h2>Your demo <em>order</em></h2>
+      <pre id="orderPreview"></pre>
+      <p class="fine-print">This is a portfolio demo. It does not send orders or collect payments.</p>
+    </div>
+  </dialog>
+</body>
+</html>
